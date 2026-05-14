@@ -1,0 +1,6 @@
+[project]
+name = "xidian-wifi"
+version = "0.1.0"
+description = "西电校园网 SRun 深澜自动认证脚本"
+requires-python = ">=3.9"
+dependencies = []
